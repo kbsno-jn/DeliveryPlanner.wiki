@@ -71,8 +71,7 @@ Testene for leveringsplan regner forventet mottaksdato med samme rutefunksjon. G
 ## ID-område
 
 - Appen bruker **78900–78950**. Området ble flyttet fra 62100–62149 fordi tabell 62100 var i bruk av en annen app i kundens miljø.
-- **Kjent konflikt med RolleSenter** (78900–78949): page 78900 og pageextension 78901–78902. Appene kan ikke installeres i samme miljø.
-- Hverken DeliveryPlanner eller RolleSenter står i listen over delte apper i AL-Development-Guidelines. Listen bør oppdateres.
+- DeliveryPlanner står ikke i listen over delte apper i AL-Development-Guidelines. Listen bør oppdateres.
 
 ## Pull requests
 
