@@ -2,8 +2,6 @@
 
 DeliveryPlanner er en per-tenant-utvidelse (PTE) for Business Central. Den fyller opp butikker fra ett hovedlager hver natt med frigitte overføringsordrer. Målet er riktig beholdning i hver butikk til riktig tid.
 
-> Wikien beskriver appen slik den er etter at branchen `new_feature` er merget. `main` har fortsatt ID-område 62100–62149 og mangler leveringsdager, avviksliste, nøkkeltall, varsling og godkjenning.
-
 ## Kort fortalt
 
 - **Salgstakt:** Salg per dag varen var på lager i butikken, ikke per kalenderdag. Dager varen var utsolgt, holdes utenfor.
